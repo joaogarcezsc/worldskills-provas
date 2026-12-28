@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\provaoficial-modulo4-segundaresolucao-worldskills\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj": {}
+    "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj": {}
   },
   "projects": {
-    "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\provaoficial-modulo4-segundaresolucao-worldskills\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj": {
+    "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\provaoficial-modulo4-segundaresolucao-worldskills\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj",
+        "projectUniqueName": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj",
         "projectName": "GreenWave.Control.Contracts",
-        "projectPath": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\provaoficial-modulo4-segundaresolucao-worldskills\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj",
+        "projectPath": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj",
         "packagesPath": "C:\\Users\\joaom\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\provaoficial-modulo4-segundaresolucao-worldskills\\src\\GreenWave.Control.Contracts\\obj\\",
+        "outputPath": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

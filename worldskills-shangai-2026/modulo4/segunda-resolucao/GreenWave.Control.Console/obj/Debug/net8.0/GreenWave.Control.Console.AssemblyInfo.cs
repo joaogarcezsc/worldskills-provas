@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GreenWave.Control.Console")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39a4753dd374c85806f524d88d65c330f64106dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8b7cffa94db87351217fc8e44649ab9a7c8edd37")]
 [assembly: System.Reflection.AssemblyProductAttribute("GreenWave.Control.Console")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GreenWave.Control.Console")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

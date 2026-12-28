@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2222222-2222-2222-2222-222222222222}|src\\GreenWave.Control.Services\\GreenWave.Control.Services.csproj|c:\\users\\joaom\\onedrive\\documentos\\github\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\greenwave.control.services\\signaloptimizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2222222-2222-2222-2222-222222222222}|src\\GreenWave.Control.Services\\GreenWave.Control.Services.csproj|solutionrelative:src\\greenwave.control.services\\signaloptimizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264E6A33-5765-455F-9401-5887580B4451}|GreenWave.Control.Console\\GreenWave.Control.Console.csproj|c:\\users\\joaom\\onedrive\\documentos\\github\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\greenwave.control.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264E6A33-5765-455F-9401-5887580B4451}|GreenWave.Control.Console\\GreenWave.Control.Console.csproj|solutionrelative:greenwave.control.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj|c:\\users\\joaom\\onedrive\\documentos\\github\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\greenwave.control.contracts\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|src\\GreenWave.Control.Contracts\\GreenWave.Control.Contracts.csproj|solutionrelative:src\\greenwave.control.contracts\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\GreenWave.Control.Console\\Program.cs",
+              "RelativeDocumentMoniker": "GreenWave.Control.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\GreenWave.Control.Console\\Program.cs",
+              "RelativeToolTip": "GreenWave.Control.Console\\Program.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAQwNMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T00:24:08.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\Models.cs",
+              "RelativeDocumentMoniker": "src\\GreenWave.Control.Contracts\\Models.cs",
+              "ToolTip": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Contracts\\Models.cs",
+              "RelativeToolTip": "src\\GreenWave.Control.Contracts\\Models.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T00:16:17.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignalOptimizer.cs",
+              "DocumentMoniker": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Services\\SignalOptimizer.cs",
+              "RelativeDocumentMoniker": "src\\GreenWave.Control.Services\\SignalOptimizer.cs",
+              "ToolTip": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\segunda-resolucao\\src\\GreenWave.Control.Services\\SignalOptimizer.cs",
+              "RelativeToolTip": "src\\GreenWave.Control.Services\\SignalOptimizer.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAgwKkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T00:09:04.292Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

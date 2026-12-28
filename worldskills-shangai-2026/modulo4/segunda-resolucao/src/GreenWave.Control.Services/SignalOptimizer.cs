@@ -142,15 +142,35 @@ namespace GreenWave.Control.Services
                         contDiference++;
                     }
                 }
+                
+                foreach (var greenDist in intDistribution)
+                {
+                    foreach (var phase in program.Phases)
+                    {
+                        if(greenDist.Key == phase.ID)
+                        {
+                            if(greenDist.Value < phase.MinGreen)
+                            {
+                                intDistribution[greenDist.Key] = phase.MinGreen;
+                            }
+
+                            if(greenDist.Value > phase.MaxGreen)
+                            {
+                                intDistribution[greenDist.Key] = phase.MaxGreen;
+                            }
+                        }
+                    }
+                }
+
                 greenDistribution = intDistribution;
 
                 foreach (var greenDist in greenDistribution)
                 {
                     PhaseGreen green = new PhaseGreen(greenDist.Key, greenDist.Value);
+                    cycleLength += greenDist.Value + program.LostTimePerPhase;
                     greens.Add(green);
                 }
-
-                cycleLength = c;
+           
             }
 
             return new PhaseAllocation(cycleLength, greens);
