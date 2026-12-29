@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\terceira-resolucao\\versao-corrigida\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{681333A4-E9D1-46B3-8010-EDB8B43E5C67}|GreenWave.Control.Console\\GreenWave.Control.Console.csproj|c:\\users\\joaom\\onedrive\\documentos\\github\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\terceira-resolucao\\versao-corrigida\\greenwave.control.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{681333A4-E9D1-46B3-8010-EDB8B43E5C67}|GreenWave.Control.Console\\GreenWave.Control.Console.csproj|solutionrelative:greenwave.control.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\terceira-resolucao\\versao-corrigida\\GreenWave.Control.Console\\Program.cs",
+              "RelativeDocumentMoniker": "GreenWave.Control.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\joaom\\OneDrive\\Documentos\\GitHub\\worldskills-provas-\\worldskills-shangai-2026\\modulo4\\terceira-resolucao\\versao-corrigida\\GreenWave.Control.Console\\Program.cs",
+              "RelativeToolTip": "GreenWave.Control.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T00:39:20.353Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

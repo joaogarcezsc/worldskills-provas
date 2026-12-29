@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GreenWave.Control.Services")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63d10c1db0a1d98e790dc3a5728b3f7b4c7dbbb8")]
 [assembly: System.Reflection.AssemblyProductAttribute("GreenWave.Control.Services")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GreenWave.Control.Services")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
