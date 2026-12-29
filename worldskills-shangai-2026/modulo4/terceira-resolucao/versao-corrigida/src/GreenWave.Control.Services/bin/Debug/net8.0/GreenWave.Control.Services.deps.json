@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GreenWave.Control.Services/1.0.0": {
+        "dependencies": {
+          "GreenWave.Control.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "GreenWave.Control.Services.dll": {}
+        }
+      },
+      "GreenWave.Control.Contracts/1.0.0": {
+        "runtime": {
+          "GreenWave.Control.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GreenWave.Control.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GreenWave.Control.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

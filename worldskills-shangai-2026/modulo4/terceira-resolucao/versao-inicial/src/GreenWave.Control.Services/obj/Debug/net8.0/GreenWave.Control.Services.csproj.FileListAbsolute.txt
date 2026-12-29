@@ -1,0 +1,15 @@
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\bin\Debug\net8.0\GreenWave.Control.Services.deps.json
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\bin\Debug\net8.0\GreenWave.Control.Services.dll
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\bin\Debug\net8.0\GreenWave.Control.Services.pdb
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\bin\Debug\net8.0\GreenWave.Control.Contracts.dll
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\bin\Debug\net8.0\GreenWave.Control.Contracts.pdb
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.csproj.AssemblyReference.cache
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.AssemblyInfoInputs.cache
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.AssemblyInfo.cs
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.csproj.CoreCompileInputs.cache
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWav.018770C8.Up2Date
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.dll
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\refint\GreenWave.Control.Services.dll
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\GreenWave.Control.Services.pdb
+C:\Users\joaom\OneDrive\Desktop\prova\src\GreenWave.Control.Services\obj\Debug\net8.0\ref\GreenWave.Control.Services.dll
