@@ -1,0 +1,159 @@
+{
+  "description": "Cenarios de teste baseados nos exemplos e casos de borda da Sessao 4 (GreenWave)",
+  "scenarios": [
+    {
+      "name": "Exemplo_Validacao_PDF",
+      "component": "ISignalProgramValidator",
+      "program": {
+        "Movements": [
+          {
+            "ID": "M1",
+            "Turn": "Through",
+            "SaturationFlow": 1800
+          }
+        ],
+        "Phases": [
+          {
+            "ID": "P1",
+            "MovementIds": [
+              "M9"
+            ],
+            "IsPedestrian": false,
+            "MinGreen": 10,
+            "MaxGreen": 5,
+            "PedestrianWalk": null
+          }
+        ],
+        "LostTimePerPhase": 4,
+        "MinCycle": 40,
+        "MaxCycle": 120,
+        "Conflicts": []
+      },
+      "expected": {
+        "IsValid": false,
+        "Issues": [
+          "unknown-movement",
+          "invalid-green-bounds"
+        ]
+      }
+    },
+    {
+      "name": "Exemplo_Demanda_PDF",
+      "component": "IDemandCalculator",
+      "program": {
+        "Movements": [
+          {
+            "ID": "M1",
+            "Turn": "Through",
+            "SaturationFlow": 1800
+          },
+          {
+            "ID": "M2",
+            "Turn": "Left",
+            "SaturationFlow": 1900
+          }
+        ],
+        "Phases": [
+          {
+            "ID": "P1",
+            "MovementIds": [
+              "M1",
+              "M2"
+            ],
+            "IsPedestrian": false,
+            "MinGreen": 10,
+            "MaxGreen": 60,
+            "PedestrianWalk": null
+          }
+        ],
+        "LostTimePerPhase": 4,
+        "MinCycle": 40,
+        "MaxCycle": 120,
+        "Conflicts": []
+      },
+      "frames": [
+        {
+          "TimeSecond": 0,
+          "ArrivalsByMovement": {
+            "M1": 540,
+            "M2": 300
+          }
+        }
+      ],
+      "expected": [
+        {
+          "PhaseId": "P1",
+          "CriticalRatio": 0.3
+        }
+      ]
+    },
+    {
+      "name": "Exemplo_Otimizador_Webster_PDF",
+      "component": "ISignalOptimizer",
+      "program": {
+        "Movements": [],
+        "Phases": [
+          {
+            "ID": "P1",
+            "MovementIds": [],
+            "IsPedestrian": false,
+            "MinGreen": 10,
+            "MaxGreen": 80,
+            "PedestrianWalk": null
+          },
+          {
+            "ID": "P2",
+            "MovementIds": [],
+            "IsPedestrian": false,
+            "MinGreen": 10,
+            "MaxGreen": 80,
+            "PedestrianWalk": null
+          },
+          {
+            "ID": "P3",
+            "MovementIds": [],
+            "IsPedestrian": false,
+            "MinGreen": 10,
+            "MaxGreen": 80,
+            "PedestrianWalk": null
+          }
+        ],
+        "LostTimePerPhase": 4,
+        "MinCycle": 40,
+        "MaxCycle": 120,
+        "Conflicts": []
+      },
+      "demand": [
+        {
+          "PhaseId": "P1",
+          "CriticalRatio": 0.3
+        },
+        {
+          "PhaseId": "P2",
+          "CriticalRatio": 0.25
+        },
+        {
+          "PhaseId": "P3",
+          "CriticalRatio": 0.2
+        }
+      ],
+      "expected": {
+        "CycleLength": 92,
+        "Greens": [
+          {
+            "PhaseId": "P1",
+            "Green": 32
+          },
+          {
+            "PhaseId": "P2",
+            "Green": 27
+          },
+          {
+            "PhaseId": "P3",
+            "Green": 21
+          }
+        ]
+      }
+    }
+  ]
+}
