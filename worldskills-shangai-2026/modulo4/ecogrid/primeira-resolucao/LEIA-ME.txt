@@ -1,0 +1,13 @@
+﻿EcoGrid v2.0 - datafiles (.NET 8)
+Material de treino, não oficial
+
+O QUE VEM PRONTO
+- EcoGrid.sln
+- EcoGrid.Billing.Contracts: modelos e interfaces, iguais ao apêndice da prova.
+  Não precisa copiar o código do PDF, e este projeto não deve ser alterado.
+- EcoGrid.Billing.Services: projeto vazio, já com a referência ao Contracts.
+
+O QUE VOCÊ FAZ
+- Crie em EcoGrid.Billing.Services as classes públicas PlanValidator,
+  ConsumptionCalculator e BillCalculator, conforme a prova.
+- Na entrega, compacte a solução em .zip sem as pastas bin e obj.
